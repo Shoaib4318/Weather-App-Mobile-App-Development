@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="splash_start">#2F80ED</color>
+    <color name="splash_end">#56CCF2</color>
+    <color name="home_start">#8E2DE2</color>
+    <color name="home_end">#FF0080</color>
+    <color name="search_bg">#33FFFFFF</color>
+    <color name="city_bg">#22FFFFFF</color>
+</resources>

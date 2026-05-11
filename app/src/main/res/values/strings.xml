@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Weather App</string>
+    <string name="weather_app">WeatherApp</string>
+    <string name="tagline">Your weather companion</string>
+    <string name="weather_search">Weather Search</string>
+    <string name="find_weather">Find weather in your city</string>
+    <string name="enter_city">Enter city name&#8230;</string>
+    <string name="humidity">Humidity</string>
+    <string name="wind_speed">Wind Speed</string>
+    <string name="sunrise">Sunrise</string>
+    <string name="sunset">Sunset</string>
+    <string name="visibility">Visibility</string>
+    <string name="pressure">Pressure</string>
+    <string name="temp_format">%1$d°C</string>
+    <string name="max_temp_format">Max Temp: %1$d°C</string>
+    <string name="min_temp_format">Min Temp: %1$d°C</string>
+    <string name="humidity_value">%1$d%%</string>
+    <string name="wind_speed_value">%1$.2f km/h</string>
+    <string name="pressure_value">%1$d mb</string>
+    <string name="visibility_value">%1$d km</string>
+</resources>
